@@ -28,3 +28,6 @@ article a:hover{text-decoration-thickness:2px}
 sup.fn a{color:var(--accent);text-decoration:none;padding:0 .1em}
 sup.fn a:hover{text-decoration:underline}
 .lang a[aria-current="page"]{color:var(--ink)}
+h1,.entries .entry-title{text-wrap:balance}
+.latest time,.entries .date{white-space:nowrap}
+.latest .latest-date{display:block;font-size:.85em;margin-top:.15rem}
