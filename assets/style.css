@@ -11,4 +11,20 @@ p{margin:0 0 1.2rem}
 footer{margin-top:4rem;color:var(--muted);font:14px/1.5 system-ui,sans-serif}
 article a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:.18em}
 article a:hover{text-decoration-thickness:2px}
-article p:last-child{margin-top:2rem;font-style:italic}
+.closing{margin-top:2rem;font-style:italic}
+.latest{margin-top:3rem;color:var(--muted);font-size:1rem}
+.latest a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:.18em}
+.date{display:block;margin:-0.75rem 0 2rem;color:var(--muted);font:14px/1.5 system-ui,sans-serif;letter-spacing:.02em}
+.entries{list-style:none;padding:0;margin:0}
+.entries li{margin:0 0 2.2rem}
+.entries .entry-title{font-size:1.25rem;color:var(--ink);text-decoration:none}
+.entries .entry-title:hover{color:var(--accent)}
+.entries .date{margin:.15rem 0 .4rem}
+.entries .summary{margin:0;color:var(--muted)}
+.footnotes{margin-top:3.5rem;padding-top:1rem;border-top:1px solid #e3ddd2;color:var(--muted);font-size:.92rem;line-height:1.6}
+.footnotes ol{padding-left:1.2rem;margin:0}
+.footnotes li{margin:0 0 .6rem}
+.footnotes a,.latest a{color:var(--accent)}
+sup.fn a{color:var(--accent);text-decoration:none;padding:0 .1em}
+sup.fn a:hover{text-decoration:underline}
+.lang a[aria-current="page"]{color:var(--ink)}
